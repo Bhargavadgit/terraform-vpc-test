@@ -1,12 +1,14 @@
-variables "project" {
+variable "project" {
     type = string
+    default = "roboshop"
 }
 
-variables "project" {
+variable "environment" {
     type = string
+     default = "dev"
 }
 
-variables "vpc_tags" {
+variable "vpc_tags" {
     type = map
     default = {}
 }

@@ -8,7 +8,8 @@ output "IGW-id1" {
 }
 
 output "public-subnet-ids" {
-    value = module.subnet.public[*].id
+    value =  module.subnet_public.public-subnet-ids  # value = module.subnet.public[*].id
+    
 }
 
 output "sub-pub-rt" {
